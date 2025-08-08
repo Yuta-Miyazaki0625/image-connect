@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>スクリーンショット結合ツール</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>スクリーンショット結合ツール</h1>
+  <div id="drop-area" contenteditable="true">
+    ここにスクリーンショットをペーストしてください（Ctrl+V）
+  </div>
+  <div id="preview"></div>
+  <canvas id="result-canvas" style="display:none;"></canvas>
+  <button id="download-btn" disabled>ダウンロード</button>
+  <script src="app.js"></script>
+</body>
+</html>
